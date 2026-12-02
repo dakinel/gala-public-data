@@ -1627,6 +1627,25 @@
       "owner": "Self",
       "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf",
       "comment": ""
+    },
+    {
+      "politician_name": "Suzan K. DelBene",
+      "representative": "Suzan K. DelBene",
+      "first_name": "Suzan K.",
+      "last_name": "DelBene",
+      "chamber": "House",
+      "office": "Representative Suzan K. DelBene (WA01)",
+      "ticker": "",
+      "asset_description": "JT Black Belt Energy Gas Dist Ala Gas",
+      "type": "Purchase",
+      "transaction_date": "11/04/2026",
+      "disclosure_date": "",
+      "notification_date": "11/04/2026",
+      "amount": "$15,001 - 05",
+      "amount_range": "$15,001 - 05",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf",
+      "comment": ""
     }
   ],
   "filings": [
@@ -1802,6 +1821,12 @@
       "doc_id": "20035779",
       "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf",
       "filed_date": "11/13/2026",
+      "parse_status": "parsed"
+    },
+    {
+      "doc_id": "20036857",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf",
+      "filed_date": "11/27/2026",
       "parse_status": "parsed"
     }
   ]
