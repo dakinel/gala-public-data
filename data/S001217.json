@@ -178,50 +178,5 @@
     "owner": "Self",
     "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/83d12cdb-288d-4937-91d3-31bbabbd3edb/",
     "comment": "--"
-  },
-  {
-    "politician_name": "Rick Scott",
-    "chamber": "Senate",
-    "bioguide_id": "S001217",
-    "ticker": null,
-    "asset_description": "Oklahoma St Wtr Res Brd Revolving Fund Revenue Bond Rate/Coupon: 5.0% Matures: 04/01/2041",
-    "asset_type": "Municipal Security",
-    "transaction_type": "Purchase",
-    "amount_range": "$100,001 - $250,000",
-    "transaction_date": "2025-06-04",
-    "notification_date": "2025-06-04",
-    "owner": "Self",
-    "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/c07a01ce-c10e-4a5a-8ee9-ec9e1f366153/",
-    "comment": "--"
-  },
-  {
-    "politician_name": "Rick Scott",
-    "chamber": "Senate",
-    "bioguide_id": "S001217",
-    "ticker": null,
-    "asset_description": "Oklahoma St Wtr Res Brd Revolving Fund Revenue Bond Rate/Coupon: 5.0% Matures: 04/01/2041",
-    "asset_type": "Municipal Security",
-    "transaction_type": "Purchase",
-    "amount_range": "$500,001 - $1,000,000",
-    "transaction_date": "2025-06-04",
-    "notification_date": "2025-06-04",
-    "owner": "Self",
-    "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/c07a01ce-c10e-4a5a-8ee9-ec9e1f366153/",
-    "comment": "--"
-  },
-  {
-    "politician_name": "Rick Scott",
-    "chamber": "Senate",
-    "bioguide_id": "S001217",
-    "ticker": null,
-    "asset_description": "Oklahoma St Wtr Res Brd Revolving Fund Revenue Bond Rate/Coupon: 5.0% Matures: 04/01/2041",
-    "asset_type": "Municipal Security",
-    "transaction_type": "Purchase",
-    "amount_range": "$250,001 - $500,000",
-    "transaction_date": "2025-06-04",
-    "notification_date": "2025-06-04",
-    "owner": "Self",
-    "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/c07a01ce-c10e-4a5a-8ee9-ec9e1f366153/",
-    "comment": "--"
   }
 ]

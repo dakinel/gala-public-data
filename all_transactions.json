@@ -2210,47 +2210,5 @@
     "transaction_type": "Purchase",
     "amount_range": "$1,001 - $15,000",
     "notification_date": "2025-06-09"
-  },
-  {
-    "politician_name": "Rick Scott",
-    "chamber": "Senate",
-    "ticker": null,
-    "asset_description": "Oklahoma St Wtr Res Brd Revolving Fund Revenue Bond Rate/Coupon: 5.0% Matures: 04/01/2041",
-    "type": "Purchase",
-    "amount": "$100,001 - $250,000",
-    "transaction_date": "2025-06-04",
-    "disclosure_date": "2025-06-04",
-    "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/c07a01ce-c10e-4a5a-8ee9-ec9e1f366153/",
-    "transaction_type": "Purchase",
-    "amount_range": "$100,001 - $250,000",
-    "notification_date": "2025-06-04"
-  },
-  {
-    "politician_name": "Rick Scott",
-    "chamber": "Senate",
-    "ticker": null,
-    "asset_description": "Oklahoma St Wtr Res Brd Revolving Fund Revenue Bond Rate/Coupon: 5.0% Matures: 04/01/2041",
-    "type": "Purchase",
-    "amount": "$500,001 - $1,000,000",
-    "transaction_date": "2025-06-04",
-    "disclosure_date": "2025-06-04",
-    "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/c07a01ce-c10e-4a5a-8ee9-ec9e1f366153/",
-    "transaction_type": "Purchase",
-    "amount_range": "$500,001 - $1,000,000",
-    "notification_date": "2025-06-04"
-  },
-  {
-    "politician_name": "Rick Scott",
-    "chamber": "Senate",
-    "ticker": null,
-    "asset_description": "Oklahoma St Wtr Res Brd Revolving Fund Revenue Bond Rate/Coupon: 5.0% Matures: 04/01/2041",
-    "type": "Purchase",
-    "amount": "$250,001 - $500,000",
-    "transaction_date": "2025-06-04",
-    "disclosure_date": "2025-06-04",
-    "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/c07a01ce-c10e-4a5a-8ee9-ec9e1f366153/",
-    "transaction_type": "Purchase",
-    "amount_range": "$250,001 - $500,000",
-    "notification_date": "2025-06-04"
   }
 ]
