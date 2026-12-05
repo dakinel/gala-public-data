@@ -18,6 +18,25 @@
       "owner": "Self",
       "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034736.pdf",
       "comment": ""
+    },
+    {
+      "politician_name": "Sam T. Liccardo",
+      "representative": "Sam T. Liccardo",
+      "first_name": "Sam T.",
+      "last_name": "Liccardo",
+      "chamber": "House",
+      "office": "Representative Sam T. Liccardo (CA16)",
+      "ticker": "",
+      "asset_description": "Federal Home Loan Bank bonds [GS]",
+      "type": "Purchase",
+      "transaction_date": "11/30/2026",
+      "disclosure_date": "",
+      "notification_date": "11/30/2026",
+      "amount": "$15,001 - $50,000",
+      "amount_range": "$15,001 - $50,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf",
+      "comment": ""
     }
   ],
   "filings": [
@@ -26,6 +45,12 @@
       "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034736.pdf",
       "filed_date": "7/27/2026",
       "parse_status": "parsed_empty"
+    },
+    {
+      "doc_id": "20037958",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf",
+      "filed_date": "12/3/2026",
+      "parse_status": "parsed"
     }
   ]
 }

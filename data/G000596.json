@@ -448,50 +448,5 @@
     "owner": "Self",
     "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030548.pdf",
     "comment": ""
-  },
-  {
-    "politician_name": "Marjorie Taylor Greene",
-    "chamber": "House",
-    "bioguide_id": "",
-    "ticker": "AMAT",
-    "asset_description": "Applied Materials, Inc. - Common Stock",
-    "asset_type": "Stock",
-    "transaction_type": "Purchase",
-    "amount_range": "$1,001 - $15,000",
-    "transaction_date": "2025-06-06",
-    "notification_date": "2025-06-09",
-    "owner": "Self",
-    "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030539.pdf",
-    "comment": ""
-  },
-  {
-    "politician_name": "Marjorie Taylor Greene",
-    "chamber": "House",
-    "bioguide_id": "",
-    "ticker": "NFLX",
-    "asset_description": "Netflix, Inc. - Common Stock",
-    "asset_type": "Stock",
-    "transaction_type": "Purchase",
-    "amount_range": "$1,001 - $15,000",
-    "transaction_date": "2025-06-06",
-    "notification_date": "2025-06-09",
-    "owner": "Self",
-    "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030539.pdf",
-    "comment": ""
-  },
-  {
-    "politician_name": "Marjorie Taylor Greene",
-    "chamber": "House",
-    "bioguide_id": "",
-    "ticker": "NOW",
-    "asset_description": "ServiceNow, Inc. Common Stock",
-    "asset_type": "Stock",
-    "transaction_type": "Purchase",
-    "amount_range": "$1,001 - $15,000",
-    "transaction_date": "2025-06-06",
-    "notification_date": "2025-06-09",
-    "owner": "Self",
-    "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030539.pdf",
-    "comment": ""
   }
 ]

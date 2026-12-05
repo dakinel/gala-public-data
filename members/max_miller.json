@@ -733,6 +733,25 @@
       "owner": "Self",
       "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035715.pdf",
       "comment": ""
+    },
+    {
+      "politician_name": "Max Miller",
+      "representative": "Max Miller",
+      "first_name": "Max",
+      "last_name": "Miller",
+      "chamber": "House",
+      "office": "Representative Max Miller (OH07)",
+      "ticker": "",
+      "asset_description": "AIX Ventures Fund II, LP (GLAS",
+      "type": "Sale (Partial)",
+      "transaction_date": "11/05/2026",
+      "disclosure_date": "",
+      "notification_date": "12/03/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf",
+      "comment": ""
     }
   ],
   "filings": [
@@ -836,6 +855,12 @@
       "doc_id": "20035715",
       "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035715.pdf",
       "filed_date": "10/27/2026",
+      "parse_status": "parsed"
+    },
+    {
+      "doc_id": "20037954",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf",
+      "filed_date": "12/3/2026",
       "parse_status": "parsed"
     }
   ]
