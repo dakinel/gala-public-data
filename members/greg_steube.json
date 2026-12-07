@@ -93,6 +93,25 @@
       "owner": "Self",
       "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034345.pdf",
       "comment": ""
+    },
+    {
+      "politician_name": "Greg Steube",
+      "representative": "Greg Steube",
+      "first_name": "Greg",
+      "last_name": "Steube",
+      "chamber": "House",
+      "office": "Representative Greg Steube (FL17)",
+      "ticker": "",
+      "asset_description": "SP Pinnacle Financial Partners, Inc. -",
+      "type": "Sale (Full)",
+      "transaction_date": "10/29/2026",
+      "disclosure_date": "",
+      "notification_date": "11/30/2026",
+      "amount": "$15,001",
+      "amount_range": "$15,001",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
+      "comment": ""
     }
   ],
   "filings": [
@@ -113,6 +132,12 @@
       "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030673.pdf",
       "filed_date": "7/16/2025",
       "parse_status": "parse_failed"
+    },
+    {
+      "doc_id": "20035057",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
+      "filed_date": "12/4/2026",
+      "parse_status": "parsed"
     }
   ]
 }
