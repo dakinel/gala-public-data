@@ -18,6 +18,25 @@
       "owner": "Self",
       "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027916.pdf",
       "comment": ""
+    },
+    {
+      "politician_name": "Daniel Goldman",
+      "representative": "Daniel Goldman",
+      "first_name": "Daniel",
+      "last_name": "Goldman",
+      "chamber": "House",
+      "office": "Representative Daniel Goldman (NY10)",
+      "ticker": "",
+      "asset_description": "Taboola.com Ltd. - Ordinary Shares",
+      "type": "Sale (Full)",
+      "transaction_date": "11/16/2026",
+      "disclosure_date": "",
+      "notification_date": "12/02/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
+      "comment": ""
     }
   ],
   "filings": [
@@ -26,6 +45,12 @@
       "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027916.pdf",
       "filed_date": "3/28/2025",
       "parse_status": "parse_failed"
+    },
+    {
+      "doc_id": "20037942",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
+      "filed_date": "12/7/2026",
+      "parse_status": "parsed"
     }
   ]
 }
