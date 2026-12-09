@@ -545,6 +545,25 @@
       "owner": "Self",
       "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036849.pdf",
       "comment": ""
+    },
+    {
+      "politician_name": "Steve Cohen",
+      "representative": "Steve Cohen",
+      "first_name": "Steve",
+      "last_name": "Cohen",
+      "chamber": "House",
+      "office": "Representative Steve Cohen (TN09)",
+      "ticker": "",
+      "asset_description": "US Treas Bills Int 0.000% Mat",
+      "type": "Purchase",
+      "transaction_date": "11/25/2026",
+      "disclosure_date": "",
+      "notification_date": "12/03/2026",
+      "amount": "$250,001 - 2",
+      "amount_range": "$250,001 - 2",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf",
+      "comment": ""
     }
   ],
   "filings": [
@@ -648,6 +667,12 @@
       "doc_id": "20036849",
       "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036849.pdf",
       "filed_date": "11/18/2026",
+      "parse_status": "parsed"
+    },
+    {
+      "doc_id": "20037975",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf",
+      "filed_date": "12/8/2026",
       "parse_status": "parsed"
     }
   ]
