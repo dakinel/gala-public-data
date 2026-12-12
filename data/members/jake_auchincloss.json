@@ -150,6 +150,25 @@
       "owner": "Self",
       "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033492.pdf",
       "comment": ""
+    },
+    {
+      "politician_name": "Jake Auchincloss",
+      "representative": "Jake Auchincloss",
+      "first_name": "Jake",
+      "last_name": "Auchincloss",
+      "chamber": "House",
+      "office": "Representative Jake Auchincloss (MA04)",
+      "ticker": "",
+      "asset_description": "SP State Street Corporation Common",
+      "type": "Sale (Partial)",
+      "transaction_date": "11/17/2026",
+      "disclosure_date": "",
+      "notification_date": "11/17/2026",
+      "amount": "$50,001",
+      "amount_range": "$50,001",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
+      "comment": ""
     }
   ],
   "filings": [
@@ -188,6 +207,12 @@
       "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033492.pdf",
       "filed_date": "11/18/2025",
       "parse_status": "parse_failed"
+    },
+    {
+      "doc_id": "20036867",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
+      "filed_date": "12/10/2026",
+      "parse_status": "parsed"
     }
   ]
 }

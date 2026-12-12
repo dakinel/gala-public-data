@@ -4282,6 +4282,63 @@
       "owner": "Self",
       "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
       "comment": ""
+    },
+    {
+      "politician_name": "David J. Taylor",
+      "representative": "David J. Taylor",
+      "first_name": "David J.",
+      "last_name": "Taylor",
+      "chamber": "House",
+      "office": "Representative David J. Taylor (OH02)",
+      "ticker": "T",
+      "asset_description": "AT&T Inc. (T) [ST]",
+      "type": "Sale (Full)",
+      "transaction_date": "12/09/2026",
+      "disclosure_date": "",
+      "notification_date": "12/10/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+      "comment": ""
+    },
+    {
+      "politician_name": "David J. Taylor",
+      "representative": "David J. Taylor",
+      "first_name": "David J.",
+      "last_name": "Taylor",
+      "chamber": "House",
+      "office": "Representative David J. Taylor (OH02)",
+      "ticker": "",
+      "asset_description": "F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown) JP Morgan Chase & Co. Common",
+      "type": "Purchase",
+      "transaction_date": "12/09/2026",
+      "disclosure_date": "",
+      "notification_date": "12/10/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+      "comment": ""
+    },
+    {
+      "politician_name": "David J. Taylor",
+      "representative": "David J. Taylor",
+      "first_name": "David J.",
+      "last_name": "Taylor",
+      "chamber": "House",
+      "office": "Representative David J. Taylor (OH02)",
+      "ticker": "JPM",
+      "asset_description": "Stock (JPM) [ST] F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave JP Morgan Chase & Co. Common",
+      "type": "Purchase",
+      "transaction_date": "12/09/2026",
+      "disclosure_date": "",
+      "notification_date": "12/10/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+      "comment": ""
     }
   ],
   "filings": [
@@ -4469,6 +4526,12 @@
       "doc_id": "20037919",
       "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
       "filed_date": "11/29/2026",
+      "parse_status": "parsed"
+    },
+    {
+      "doc_id": "20038015",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+      "filed_date": "12/10/2026",
       "parse_status": "parsed"
     }
   ]

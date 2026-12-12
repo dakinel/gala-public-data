@@ -132,6 +132,12 @@
       "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
       "filed_date": "11/5/2026",
       "parse_status": "parsed_empty"
+    },
+    {
+      "doc_id": "9116437",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
+      "filed_date": "12/10/2026",
+      "parse_status": "parsed_empty"
     }
   ]
 }
