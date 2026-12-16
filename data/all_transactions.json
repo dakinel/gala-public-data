@@ -2154,19 +2154,5 @@
     "transaction_type": "Purchase",
     "amount_range": "$1,000,001",
     "notification_date": "2025-06-20"
-  },
-  {
-    "politician_name": "Marjorie Taylor Greene",
-    "chamber": "House",
-    "ticker": "SNOW",
-    "asset_description": "Snowflake Inc. Class A Common Stock",
-    "type": "Purchase",
-    "amount": "$1,001 - $15,000",
-    "transaction_date": "2025-06-17",
-    "disclosure_date": "2025-06-18",
-    "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030548.pdf",
-    "transaction_type": "Purchase",
-    "amount_range": "$1,001 - $15,000",
-    "notification_date": "2025-06-18"
   }
 ]

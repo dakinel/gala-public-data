@@ -14539,6 +14539,26 @@
       "owner": "Joint",
       "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/",
       "comment": "--"
+    },
+    {
+      "politician_name": "Armstrong Armstrong, Alan (Senator)",
+      "first_name": "Armstrong",
+      "last_name": "Armstrong, Alan (Senator)",
+      "senator": "Armstrong Armstrong, Alan (Senator)",
+      "chamber": "Senate",
+      "ticker": "",
+      "asset_description": "Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01",
+      "asset_type": "Municipal Security",
+      "type": "Purchase",
+      "transaction_type": "Purchase",
+      "transaction_date": "11/25/2026",
+      "notification_date": "Alan",
+      "disclosure_date": "Alan",
+      "amount": "$15,001 - $50,000",
+      "amount_range": "$15,001 - $50,000",
+      "owner": "Joint",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+      "comment": "--"
     }
   ],
   "filings": []

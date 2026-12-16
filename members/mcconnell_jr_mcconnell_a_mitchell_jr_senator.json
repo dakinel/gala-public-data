@@ -159,6 +159,26 @@
       "owner": "Spouse",
       "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/bf5feb82-a589-4318-a3ba-5905269d580a/",
       "comment": "Dividend Reinvestment"
+    },
+    {
+      "politician_name": "McConnell, Jr. McConnell, A. Mitchell Jr. (Senator)",
+      "first_name": "McConnell, Jr.",
+      "last_name": "McConnell, A. Mitchell Jr. (Senator)",
+      "senator": "McConnell, Jr. McConnell, A. Mitchell Jr. (Senator)",
+      "chamber": "Senate",
+      "ticker": "WFC",
+      "asset_description": "Wells Fargo & Company Common Stock",
+      "asset_type": "Stock",
+      "type": "Purchase",
+      "transaction_type": "Purchase",
+      "transaction_date": "12/01/2026",
+      "notification_date": "A. Mitchell",
+      "disclosure_date": "A. Mitchell",
+      "amount": "$15,001 - $50,000",
+      "amount_range": "$15,001 - $50,000",
+      "owner": "Spouse",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+      "comment": "Dividend Reinvestment"
     }
   ],
   "filings": []
