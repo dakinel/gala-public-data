@@ -1,0 +1,31 @@
+{
+  "trades": [
+    {
+      "politician_name": "Mark Messmer",
+      "representative": "Mark Messmer",
+      "first_name": "Mark",
+      "last_name": "Messmer",
+      "chamber": "House",
+      "office": "Representative Mark Messmer (IN08)",
+      "ticker": "SVBT",
+      "asset_description": "SVB&T CORP (SVBT) [ST]",
+      "type": "Sale (Full)",
+      "transaction_date": "11/20/2026",
+      "disclosure_date": "",
+      "notification_date": "11/20/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
+      "comment": ""
+    }
+  ],
+  "filings": [
+    {
+      "doc_id": "20037968",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
+      "filed_date": "12/16/2026",
+      "parse_status": "parsed"
+    }
+  ]
+}

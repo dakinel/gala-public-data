@@ -1,0 +1,69 @@
+{
+  "trades": [
+    {
+      "politician_name": "Grace Meng",
+      "representative": "Grace Meng",
+      "first_name": "Grace",
+      "last_name": "Meng",
+      "chamber": "House",
+      "office": "Representative Grace Meng (NY06)",
+      "ticker": "",
+      "asset_description": "DC Alphabet Inc. - Class A Common",
+      "type": "Purchase",
+      "transaction_date": "11/20/2026",
+      "disclosure_date": "",
+      "notification_date": "11/20/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+      "comment": ""
+    },
+    {
+      "politician_name": "Grace Meng",
+      "representative": "Grace Meng",
+      "first_name": "Grace",
+      "last_name": "Meng",
+      "chamber": "House",
+      "office": "Representative Grace Meng (NY06)",
+      "ticker": "GOOGL",
+      "asset_description": "Stock (GOOGL) [ST] F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: ETrade - Custodian UTMA/UGMA JT Alphabet Inc. - Class A Common",
+      "type": "Purchase",
+      "transaction_date": "11/20/2026",
+      "disclosure_date": "",
+      "notification_date": "11/20/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+      "comment": ""
+    },
+    {
+      "politician_name": "Grace Meng",
+      "representative": "Grace Meng",
+      "first_name": "Grace",
+      "last_name": "Meng",
+      "chamber": "House",
+      "office": "Representative Grace Meng (NY06)",
+      "ticker": "GOOGL",
+      "asset_description": "Stock (GOOGL) [ST] F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: ETrade - Joint SP L3Harris Technologies, Inc. Common",
+      "type": "Sale (Full)",
+      "transaction_date": "11/16/2026",
+      "disclosure_date": "",
+      "notification_date": "11/16/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+      "comment": ""
+    }
+  ],
+  "filings": [
+    {
+      "doc_id": "20021826",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+      "filed_date": "12/16/2026",
+      "parse_status": "parsed"
+    }
+  ]
+}
