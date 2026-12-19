@@ -2140,19 +2140,5 @@
     "transaction_type": "Other",
     "amount_range": "$1,001 - $15,000",
     "notification_date": "2025-07-01"
-  },
-  {
-    "politician_name": "Nancy Pelosi",
-    "chamber": "House",
-    "ticker": "AVGO",
-    "asset_description": "Broadcom Inc. - Common Stock",
-    "type": "Purchase",
-    "amount": "$1,000,001",
-    "transaction_date": "2025-06-20",
-    "disclosure_date": "2025-06-20",
-    "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030630.pdf",
-    "transaction_type": "Purchase",
-    "amount_range": "$1,000,001",
-    "notification_date": "2025-06-20"
   }
 ]

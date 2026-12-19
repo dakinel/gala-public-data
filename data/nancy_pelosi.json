@@ -58,20 +58,5 @@
     "owner": "Spouse",
     "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033725.pdf",
     "comment": ""
-  },
-  {
-    "politician_name": "Nancy Pelosi",
-    "chamber": "House",
-    "bioguide_id": "",
-    "ticker": "AVGO",
-    "asset_description": "Broadcom Inc. - Common Stock",
-    "asset_type": "Stock",
-    "transaction_type": "Purchase",
-    "amount_range": "$1,000,001",
-    "transaction_date": "2025-06-20",
-    "notification_date": "2025-06-20",
-    "owner": "Spouse",
-    "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030630.pdf",
-    "comment": ""
   }
 ]
