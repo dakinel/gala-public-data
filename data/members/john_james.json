@@ -18,6 +18,25 @@
       "owner": "Self",
       "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034949.pdf",
       "comment": ""
+    },
+    {
+      "politician_name": "John James",
+      "representative": "John James",
+      "first_name": "John",
+      "last_name": "James",
+      "chamber": "House",
+      "office": "Representative John James (MI10)",
+      "ticker": "",
+      "asset_description": "SP Anthropic, PBC - Class A Common",
+      "type": "Purchase",
+      "transaction_date": "11/19/2026",
+      "disclosure_date": "",
+      "notification_date": "11/19/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf",
+      "comment": ""
     }
   ],
   "filings": [
@@ -26,6 +45,12 @@
       "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034949.pdf",
       "filed_date": "7/12/2026",
       "parse_status": "parsed_empty"
+    },
+    {
+      "doc_id": "20036884",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf",
+      "filed_date": "12/18/2026",
+      "parse_status": "parsed"
     }
   ]
 }
