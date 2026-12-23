@@ -2188,6 +2188,44 @@
       "owner": "Self",
       "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf",
       "comment": ""
+    },
+    {
+      "politician_name": "Byron Donalds",
+      "representative": "Byron Donalds",
+      "first_name": "Byron",
+      "last_name": "Donalds",
+      "chamber": "House",
+      "office": "Representative Byron Donalds (FL19)",
+      "ticker": "",
+      "asset_description": "DexCom, Inc. - Common Stock",
+      "type": "Purchase",
+      "transaction_date": "11/10/2026",
+      "disclosure_date": "",
+      "notification_date": "12/01/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037998.pdf",
+      "comment": ""
+    },
+    {
+      "politician_name": "Byron Donalds",
+      "representative": "Byron Donalds",
+      "first_name": "Byron",
+      "last_name": "Donalds",
+      "chamber": "House",
+      "office": "Representative Byron Donalds (FL19)",
+      "ticker": "DXCM",
+      "asset_description": "(DXCM) [ST] F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: Moran Wealth IRA SP DexCom, Inc. - Common Stock",
+      "type": "Purchase",
+      "transaction_date": "11/10/2026",
+      "disclosure_date": "",
+      "notification_date": "12/01/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037998.pdf",
+      "comment": ""
     }
   ],
   "filings": [
@@ -2285,6 +2323,12 @@
       "doc_id": "20035811",
       "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf",
       "filed_date": "11/16/2026",
+      "parse_status": "parsed"
+    },
+    {
+      "doc_id": "20037998",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037998.pdf",
+      "filed_date": "12/22/2026",
       "parse_status": "parsed"
     }
   ]
