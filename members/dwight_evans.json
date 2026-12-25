@@ -566,6 +566,25 @@
       "owner": "Self",
       "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034851.pdf",
       "comment": ""
+    },
+    {
+      "politician_name": "Dwight Evans",
+      "representative": "Dwight Evans",
+      "first_name": "Dwight",
+      "last_name": "Evans",
+      "chamber": "House",
+      "office": "Representative Dwight Evans (PA03)",
+      "ticker": "",
+      "asset_description": "NVIDIA Corporation - Common Stock",
+      "type": "Sale (Full)",
+      "transaction_date": "12/11/2026",
+      "disclosure_date": "",
+      "notification_date": "12/14/2026",
+      "amount": "$1,001 - $15,000",
+      "amount_range": "$1,001 - $15,000",
+      "owner": "Self",
+      "ptr_link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+      "comment": ""
     }
   ],
   "filings": [
@@ -610,6 +629,12 @@
       "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033667.pdf",
       "filed_date": "12/19/2025",
       "parse_status": "parse_failed"
+    },
+    {
+      "doc_id": "20038106",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+      "filed_date": "12/23/2026",
+      "parse_status": "parsed"
     }
   ]
 }
