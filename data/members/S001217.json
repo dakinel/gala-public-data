@@ -208,19 +208,5 @@
     "transaction_type": "Purchase",
     "amount_range": "$100,001 - $250,000",
     "notification_date": "2025-07-17"
-  },
-  {
-    "politician_name": "Rick Scott",
-    "chamber": "Senate",
-    "ticker": null,
-    "asset_description": "PTR Filing 07/01/2025 (scanned/no line items)",
-    "type": "Other",
-    "amount": "$1,001 - $15,000",
-    "transaction_date": "2025-07-01",
-    "disclosure_date": "2025-07-01",
-    "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/c07a01ce-c10e-4a5a-8ee9-ec9e1f366153/",
-    "transaction_type": "Other",
-    "amount_range": "$1,001 - $15,000",
-    "notification_date": "2025-07-01"
   }
 ]

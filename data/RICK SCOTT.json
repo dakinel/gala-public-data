@@ -43,20 +43,5 @@
     "owner": "Self",
     "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/83d12cdb-288d-4937-91d3-31bbabbd3edb/",
     "comment": ""
-  },
-  {
-    "politician_name": "Rick Scott",
-    "chamber": "Senate",
-    "bioguide_id": "",
-    "ticker": null,
-    "asset_description": "PTR Filing 07/01/2025 (scanned/no line items)",
-    "asset_type": "Other",
-    "transaction_type": "Other",
-    "amount_range": "$1,001 - $15,000",
-    "transaction_date": "2025-07-01",
-    "notification_date": "2025-07-01",
-    "owner": "Self",
-    "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/c07a01ce-c10e-4a5a-8ee9-ec9e1f366153/",
-    "comment": ""
   }
 ]
